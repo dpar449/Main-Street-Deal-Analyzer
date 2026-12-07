@@ -1,6 +1,6 @@
 # Test Plan: Main Street Deal Analyzer
 
-[![tests](https://github.com/dpar449/Mainstreet-Deal-Analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/dpar449/Mainstreet-Deal-Analyzer/actions/workflows/tests.yml)
+[![tests](https://github.com/dpar449/Main-Street-Deal-Analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/dpar449/Main-Street-Deal-Analyzer/actions/workflows/tests.yml)
 
 - **Product:** Main Street Deal Analyzer 1.0.0, a Python CLI that values small businesses for purchase and produces HTML reports
 - **Owner:** Daniel Park
